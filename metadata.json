@@ -1,0 +1,6 @@
+{
+  "name": "QRIS Scanner Pro",
+  "description": "Pemindai, penganalisis EMV/QRIS mendalam, pemeriksa risiko keamanan, perbandingan QR, dan forensik gambar oleh Tasmen Technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
